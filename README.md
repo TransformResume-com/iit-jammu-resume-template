@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-jammu-resume-template?ref=github)
 
-![IIT Jammu Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1c-51ac-722f-b8c4-1b8efd94995a/1796813340791.webp)
+![IIT Jammu Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1c-51ac-722f-b8c4-1b8efd94995a/1796813340791.webp)
 
 [Download the sample PDF](iit-jammu-resume-template.pdf)
 
